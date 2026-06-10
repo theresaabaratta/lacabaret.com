@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Cabaret | The Complete Guide to Cabaret, Burlesque &amp; Drag Entertainment</title>
+<meta name="description" content="An illustrated guide to the world of cabaret — from Le Chat Noir and the Moulin Rouge to Weimar kabarett, American burlesque, striptease, drag shows, and the modern revue.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a cabaret show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A cabaret is a form of live entertainment featuring music, song, dance, recitation, or comedy, performed in an intimate venue such as a club, restaurant, or pub where the audience is seated at tables, usually dining or drinking. Performances are typically introduced by a master of ceremonies, or MC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does the word cabaret come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The word cabaret was first recorded in 1655 and derives from a Middle Dutch word for tavern. By 1912 it had come to mean a restaurant or nightclub offering live entertainment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between cabaret and burlesque?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cabaret is the broader format — an intimate variety show with a seated audience. Burlesque is one style of act that can appear within a cabaret: a theatrical, comedic, and often risqué performance built around parody and the art of the tease."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are drag shows a form of cabaret?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Drag shows follow the classic cabaret structure — an MC, a sequence of acts, lip-sync and live vocal numbers, comedy, and audience interaction in an intimate venue — making drag one of the most popular modern forms of cabaret entertainment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a male revue?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A male revue is a choreographed stage show featuring male dancers and entertainers, descended from the variety revue tradition of cabaret. Modern male revues were popularized by Chippendales, founded in Los Angeles in 1979, and remain a staple of bachelorette parties and girls' nights out."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#161014;
+  --ink-soft:#1f171c;
+  --crimson:#a31b30;
+  --crimson-deep:#7c1424;
+  --brass:#c9a227;
+  --brass-soft:#a8862a;
+  --candle:#f0e4cc;
+  --smoke:#a29486;
+  --hairline:rgba(201,162,39,.35);
+}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+body{
+  background:var(--ink);
+  color:var(--candle);
+  font-family:'Lora',Georgia,serif;
+  font-size:1.05rem;
+  line-height:1.75;
+}
+::selection{background:var(--crimson);color:var(--candle)}
+
+h1,h2,h3,.display-face{font-family:'Limelight',cursive;font-weight:400;color:var(--candle)}
+.sub-face{font-family:'Cormorant Garamond',serif}
+
+a{color:var(--brass)}
+a:hover{color:var(--candle)}
+
+/* ---------- utility ---------- */
+.eyebrow{
+  font-family:'Lora',serif;
+  font-size:.72rem;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--brass);
+}
+.rule-ornament{
+  display:flex;align-items:center;gap:.85rem;
+  color:var(--brass);
+}
+.rule-ornament::before,.rule-ornament::after{
+  content:"";flex:1;height:1px;background:var(--hairline);
+}
+.act-number{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.35rem;
+  color:var(--brass);
+}
+.lede{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.45rem;
+  line-height:1.55;
+  color:var(--candle);
+}
+.muted-note{color:var(--smoke);font-size:.95rem}
+
+/* ---------- nav ---------- */
+.navbar{
+  background:rgba(22,16,20,.92);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--hairline);
+}
+.navbar-brand{font-family:'Limelight',cursive;color:var(--brass)!important;font-size:1.25rem;letter-spacing:.04em}
+.navbar .nav-link{color:var(--candle);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase}
+.navbar .nav-link:hover{color:var(--brass)}
+.navbar-toggler{border-color:var(--hairline)}
+.navbar-toggler-icon{filter:invert(85%) sepia(30%) saturate(400%) hue-rotate(5deg)}
+
+/* ---------- hero / marquee ---------- */
+.hero{
+  position:relative;
+  padding:7rem 0 5.5rem;
+  background:
+    radial-gradient(ellipse 90% 70% at 50% 0%, rgba(163,27,48,.28), transparent 65%),
+    radial-gradient(ellipse 60% 55% at 50% 100%, rgba(201,162,39,.10), transparent 70%),
+    var(--ink);
+}
+.proscenium{
+  border:1px solid var(--hairline);
+  outline:1px solid var(--hairline);
+  outline-offset:6px;
+  padding:3.5rem 1.5rem;
+  position:relative;
+}
+.proscenium .corner{
+  position:absolute;width:14px;height:14px;
+  border:1px solid var(--brass);
+  transform:rotate(45deg);
+  background:var(--ink);
+}
+.corner.tl{top:-8px;left:-8px}.corner.tr{top:-8px;right:-8px}
+.corner.bl{bottom:-8px;left:-8px}.corner.br{bottom:-8px;right:-8px}
+.hero h1{
+  font-size:clamp(3rem,9vw,6.5rem);
+  letter-spacing:.03em;
+  text-shadow:0 0 38px rgba(201,162,39,.35);
+}
+.marquee-dots{
+  display:flex;justify-content:center;gap:.65rem;margin:1.4rem 0;
+}
+.marquee-dots span{
+  width:7px;height:7px;border-radius:50%;
+  background:var(--brass);
+  box-shadow:0 0 10px rgba(201,162,39,.8);
+  animation:flicker 2.4s infinite;
+}
+.marquee-dots span:nth-child(2n){animation-delay:.6s}
+.marquee-dots span:nth-child(3n){animation-delay:1.2s}
+@keyframes flicker{0%,100%{opacity:1}50%{opacity:.35}}
+.btn-brass{
+  background:transparent;border:1px solid var(--brass);
+  color:var(--brass);border-radius:0;
+  letter-spacing:.22em;text-transform:uppercase;font-size:.8rem;
+  padding:.8rem 2rem;
+}
+.btn-brass:hover{background:var(--brass);color:var(--ink)}
+
+/* ---------- sections ---------- */
+.act{padding:5.5rem 0;border-top:1px solid rgba(201,162,39,.16)}
+.act-alt{background:var(--ink-soft)}
+.act h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:.35rem 0 1.2rem}
+.dropcap::first-letter{
+  font-family:'Limelight',cursive;
+  font-size:3.4em;float:left;line-height:.82;
+  padding-right:.12em;color:var(--crimson);
+}
+.fact-card{
+  background:var(--ink-soft);
+  border:1px solid var(--hairline);
+  padding:1.8rem 1.6rem;
+  height:100%;
+}
+.act-alt .fact-card{background:var(--ink)}
+.fact-card h3{font-size:1.05rem;letter-spacing:.05em;color:var(--brass);margin-bottom:.7rem}
+.fact-card p{margin-bottom:0;font-size:.97rem;color:var(--candle)}
+.year-tag{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  color:var(--crimson);font-size:1.5rem;display:block;margin-bottom:.2rem;
+}
+blockquote.stage-quote{
+  border-left:2px solid var(--crimson);
+  padding:.4rem 0 .4rem 1.4rem;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:1.35rem;color:var(--candle);
+}
+blockquote.stage-quote footer{font-family:'Lora',serif;font-style:normal;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--smoke);margin-top:.5rem}
+
+/* ---------- programme (TOC) ---------- */
+.programme{
+  border:1px solid var(--hairline);
+  outline:1px solid var(--hairline);
+  outline-offset:5px;
+  background:var(--ink-soft);
+  padding:3rem 2.2rem;
+  max-width:680px;margin:0 auto;
+}
+.programme ol{list-style:none;margin:0;padding:0}
+.programme li{margin-bottom:1.05rem}
+.programme a{
+  display:flex;align-items:baseline;gap:.7rem;
+  text-decoration:none;color:var(--candle);
+}
+.programme a:hover .prog-title{color:var(--brass)}
+.prog-num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--crimson);min-width:3.4rem}
+.prog-title{transition:color .15s}
+.prog-leader{flex:1;border-bottom:1px dotted rgba(201,162,39,.45);transform:translateY(-4px)}
+.prog-page{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--smoke)}
+
+/* ---------- glossary ---------- */
+.glossary dt{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.35rem;color:var(--brass);
+}
+.glossary dd{color:var(--candle);margin-bottom:1.4rem;font-size:.97rem}
+
+/* ---------- timeline strip ---------- */
+.timeline-strip{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--hairline)}
+.timeline-cell{
+  flex:1 1 180px;padding:1.4rem 1.2rem;
+  border-right:1px solid rgba(201,162,39,.16);
+  border-bottom:1px solid rgba(201,162,39,.16);
+}
+.timeline-cell:last-child{border-right:none}
+.timeline-cell .yr{font-family:'Limelight',cursive;color:var(--crimson);font-size:1.4rem}
+.timeline-cell p{font-size:.88rem;color:var(--smoke);margin:.3rem 0 0}
+
+/* ---------- accordion / FAQ ---------- */
+.accordion{--bs-accordion-bg:transparent;--bs-accordion-border-color:var(--hairline);--bs-accordion-color:var(--candle)}
+.accordion-button{
+  background:var(--ink-soft);color:var(--candle);
+  font-family:'Cormorant Garamond',serif;font-size:1.25rem;
+}
+.accordion-button:not(.collapsed){background:var(--crimson-deep);color:var(--candle);box-shadow:none}
+.accordion-button:focus{box-shadow:0 0 0 .2rem rgba(201,162,39,.35)}
+.accordion-button::after{filter:invert(85%) sepia(40%) saturate(500%) hue-rotate(5deg)}
+.accordion-body{color:var(--candle);background:var(--ink)}
+
+/* ---------- footer ---------- */
+footer.site-footer{
+  border-top:1px solid var(--hairline);
+  padding:3.5rem 0 2.5rem;
+  background:var(--ink-soft);
+}
+.footer-mark{font-family:'Limelight',cursive;color:var(--brass);font-size:1.4rem}
+
+img.poster{
+  border:1px solid var(--hairline);
+  outline:1px solid var(--hairline);
+  outline-offset:5px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">La Cabaret</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#overture">What Is Cabaret</a></li>
+        <li class="nav-item"><a class="nav-link" href="#act-paris">Paris</a></li>
+        <li class="nav-item"><a class="nav-link" href="#act-berlin">Berlin</a></li>
+        <li class="nav-item"><a class="nav-link" href="#act-america">America</a></li>
+        <li class="nav-item"><a class="nav-link" href="#act-drag">Drag</a></li>
+        <li class="nav-item"><a class="nav-link" href="#act-revue">The Modern Revue</a></li>
+        <li class="nav-item"><a class="nav-link" href="#glossary">Glossary</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="container">
+    <div class="proscenium text-center mx-auto" style="max-width:880px">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <p class="eyebrow mb-3">An Illustrated Guide to the Night</p>
+      <h1>La Cabaret</h1>
+      <div class="marquee-dots" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <p class="lede mx-auto" style="max-width:560px">
+        Music, song, dance, satire, and the art of the tease — the complete story of cabaret,
+        burlesque, drag, and the revue, from a Paris tavern to the modern stage.
+      </p>
+      <a class="btn btn-brass mt-3" href="#overture">Take Your Seat</a>
+    </div>
+  </div>
+</header>
+
+<!-- OVERTURE -->
+<section class="act" id="overture">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow justify-content-center"><span>Overture</span></p>
+    <h2 class="text-center">What Is Cabaret?</h2>
+    <div class="row g-5 align-items-start mt-1">
+      <div class="col-lg-7">
+        <p class="dropcap">
+          Cabaret is a form of entertainment featuring music, song, dance, recitation, or drama.
+          What sets it apart is not the act on stage but the room around it: the venue is intimate —
+          a club, a restaurant, a pub — with a small stage and an audience seated at tables, usually
+          dining or drinking. The audience does not typically dance. They watch, they drink, and they
+          are close enough to be part of the show.
+        </p>
+        <p>
+          Performances are introduced and held together by a <strong>master of ceremonies</strong>,
+          or MC (sometimes spelled <em>emcee</em> in the U.S.), whose patter between acts is itself
+          part of the art form. Rooted in its European origins, cabaret entertainment is performed by
+          an ensemble and is often — though not always — oriented toward adult audiences, with a
+          clearly underground, after-dark character. In the United States, striptease, burlesque,
+          drag shows, and solo vocalists with a pianist, as well as the venues that house them, are
+          all commonly advertised as cabarets.
+        </p>
+      </div>
+      <div class="col-lg-5">
+        <div class="fact-card">
+          <h3>Etymology</h3>
+          <span class="year-tag">1655</span>
+          <p>
+            The word <em>cabaret</em> first appears in English in 1655, derived from a Middle Dutch
+            word for <em>tavern</em>. For its first two centuries it simply meant a drinking
+            establishment that served food. By <strong>1912</strong>, the word had taken on its modern
+            meaning: a restaurant or nightclub with live entertainment.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMME -->
+<section class="act act-alt">
+  <div class="container">
+    <p class="rule-ornament eyebrow justify-content-center"><span>This Evening's Programme</span></p>
+    <div class="programme mt-4">
+      <ol>
+        <li><a href="#act-paris"><span class="prog-num">Act I</span><span class="prog-title">Paris &amp; the Birth of Cabaret</span><span class="prog-leader"></span><span class="prog-page">1881</span></a></li>
+        <li><a href="#act-berlin"><span class="prog-num">Act II</span><span class="prog-title">Berlin Kabarett &amp; the Art of Satire</span><span class="prog-leader"></span><span class="prog-page">1901</span></a></li>
+        <li><a href="#act-america"><span class="prog-num">Act III</span><span class="prog-title">America — Burlesque &amp; the Tease</span><span class="prog-leader"></span><span class="prog-page">1912</span></a></li>
+        <li><a href="#act-drag"><span class="prog-num">Act IV</span><span class="prog-title">Drag Takes the Stage</span><span class="prog-leader"></span><span class="prog-page">1920s–Now</span></a></li>
+        <li><a href="#act-revue"><span class="prog-num">Act V</span><span class="prog-title">The Modern Revue</span><span class="prog-leader"></span><span class="prog-page">1979–Now</span></a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ACT I: PARIS -->
+<section class="act" id="act-paris">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow"><span class="act-number">Act I</span><span>Paris, 1881</span></p>
+    <h2>The Birth of Cabaret: Le Chat Noir &amp; Montmartre</h2>
+    <p class="lede">Modern cabaret was born in a bohemian Paris neighborhood, under the sign of a black cat.</p>
+    <p>
+      In November 1881, impresario <strong>Rodolphe Salis</strong> opened <strong>Le Chat Noir</strong>
+      ("The Black Cat") in the Montmartre district of Paris — widely considered the first modern cabaret.
+      Salis combined the old tavern formula with something new: a nightly program of song, poetry,
+      shadow plays, and biting humor, presided over by Salis himself as the original master of
+      ceremonies, trading insults and wit with his audience. Le Chat Noir became the gathering place
+      for the artists, composers, and writers of bohemian Paris, and Théophile Steinlen's poster for
+      its touring troupe — the grinning black cat against a gold halo — remains one of the most
+      recognizable images in art history.
+    </p>
+    <p>
+      Eight years later, in 1889, the <strong>Moulin Rouge</strong> opened at the foot of Montmartre
+      under its iconic red windmill. The Moulin Rouge scaled cabaret up into spectacle: champagne,
+      orchestras, elaborate revues, and the high-kicking <strong>can-can</strong>, danced by stars
+      like La Goulue and immortalized in the posters of Henri de Toulouse-Lautrec. Other legendary
+      rooms followed — the Folies Bergère with its lavish costumed revues, and later the Lido on the
+      Champs-Élysées — establishing Paris as the world capital of nightlife entertainment.
+    </p>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>Le Chat Noir</h3>
+          <span class="year-tag">1881</span>
+          <p>The first modern cabaret. Song, poetry, shadow theatre, and an MC's sharp tongue in bohemian Montmartre.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>Moulin Rouge</h3>
+          <span class="year-tag">1889</span>
+          <p>Cabaret as spectacle — champagne, revues, and the scandalous can-can beneath the red windmill.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>Folies Bergère</h3>
+          <span class="year-tag">1890s</span>
+          <p>Lavish costumed revues that defined the "music hall" style — later launching Josephine Baker to stardom in 1926.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACT II: BERLIN -->
+<section class="act act-alt" id="act-berlin">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow"><span class="act-number">Act II</span><span>Berlin, 1901–1933</span></p>
+    <h2>Kabarett: Satire, Jazz &amp; the Weimar Night</h2>
+    <p class="lede">When cabaret crossed the Rhine, it sharpened its tongue.</p>
+    <p>
+      Germany's first cabarets opened in Berlin in 1901, and German <strong>Kabarett</strong> quickly
+      developed its own identity — less about spectacle, more about <strong>political satire and
+      gallows humor</strong>. During the Weimar Republic of the 1920s, Berlin became Europe's most
+      daring nightlife city. Its cabarets mixed jazz, dance, comedy, and song with open sexuality
+      and fearless mockery of the powerful. Performers like Marlene Dietrich rose from this world,
+      and its atmosphere was later immortalized in Christopher Isherwood's Berlin stories and the
+      musical and film <em>Cabaret</em>, set at the fictional Kit Kat Klub.
+    </p>
+    <blockquote class="stage-quote">
+      Life is a cabaret, old chum — come to the cabaret.
+      <footer>Kander &amp; Ebb, <cite>Cabaret</cite> (1966)</footer>
+    </blockquote>
+    <p>
+      The Weimar cabaret scene was extinguished by the Nazi regime after 1933, which censored and
+      closed the satirical clubs. But its template — the intimate room, the knowing MC, art with an
+      edge — became the permanent DNA of cabaret worldwide.
+    </p>
+  </div>
+</section>
+
+<!-- ACT III: AMERICA -->
+<section class="act" id="act-america">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow"><span class="act-number">Act III</span><span>America, 1912 Onward</span></p>
+    <h2>American Cabaret: Burlesque, Striptease &amp; the Supper Club</h2>
+    <p class="lede">In the United States, cabaret split into a family of forms — and learned to tease.</p>
+    <p>
+      American cabaret took root in the 1910s in New York and Chicago, then thrived in the
+      <strong>speakeasies</strong> of Prohibition, where illegal liquor, jazz, and floor shows shared
+      the same dim rooms. After repeal, the format matured into the glamorous
+      <strong>supper clubs</strong> and nightclubs of the 1930s–50s — the Copacabana, the Stork Club,
+      El Morocco — and the intimate piano-bar cabaret that survives today in rooms like the Café
+      Carlyle.
+    </p>
+    <p>
+      Alongside it ran <strong>American burlesque</strong>: a rowdy variety format of comics, singers,
+      and chorus girls that, by the 1920s and 30s, became famous for the <strong>striptease</strong>.
+      Theatres like Minsky's in New York made stars of performers such as <strong>Gypsy Rose Lee</strong>,
+      who elevated the tease into wit and theatre — proving the art was in what you <em>didn't</em>
+      show. Though city crackdowns shuttered classic burlesque by the 1940s, its DNA spread into
+      Las Vegas floor shows, go-go culture, and the modern gentlemen's club, and its theatrical
+      spirit returned in the <strong>neo-burlesque revival</strong> of the 1990s, led by performers
+      like Dita Von Teese.
+    </p>
+    <div class="timeline-strip mt-4">
+      <div class="timeline-cell"><span class="yr">1912</span><p>"Cabaret" enters American usage as restaurant-nightclub entertainment.</p></div>
+      <div class="timeline-cell"><span class="yr">1920s</span><p>Prohibition speakeasies fuse jazz, liquor &amp; floor shows.</p></div>
+      <div class="timeline-cell"><span class="yr">1930s</span><p>Minsky's burlesque &amp; the golden age of striptease.</p></div>
+      <div class="timeline-cell"><span class="yr">1950s</span><p>Supper clubs &amp; Vegas revues bring cabaret to the mainstream.</p></div>
+      <div class="timeline-cell"><span class="yr">1990s</span><p>Neo-burlesque revives the classic tease as art.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACT IV: DRAG -->
+<section class="act act-alt" id="act-drag">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow"><span class="act-number">Act IV</span><span>1920s — Today</span></p>
+    <h2>Drag Takes the Stage</h2>
+    <p class="lede">From the Pansy Craze to primetime, drag is cabaret's most visible modern heir.</p>
+    <p>
+      Female and male impersonation has been part of theatre for centuries, but drag as cabaret
+      entertainment came into its own in the twentieth century. During the late-1920s
+      <strong>"Pansy Craze,"</strong> drag performers headlined nightclubs in New York, Chicago, and
+      San Francisco. Venues like San Francisco's <strong>Finocchio's</strong> (opened 1936) ran
+      celebrated female-impersonation revues for decades, drawing Hollywood stars to their tables.
+      Harlem's drag balls, dating back to the late 1800s, evolved into the
+      <strong>ballroom culture</strong> of voguing, houses, and categories documented in
+      <em>Paris Is Burning</em>.
+    </p>
+    <p>
+      A modern drag show is classic cabaret in structure: an MC or host queen, a sequence of acts —
+      lip-sync numbers, live vocals, comedy, dance — performed close to a seated, drinking audience,
+      with tipping and audience interaction built into the ritual. Since <em>RuPaul's Drag Race</em>
+      premiered in 2009, drag has moved from underground clubs to mainstream theatres, drag brunches,
+      and touring productions, becoming one of the most bankable forms of live cabaret entertainment
+      in the world.
+    </p>
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>The Drag Show Format</h3>
+          <p>Host queen as MC · lip-sync &amp; live numbers · comedy sets · audience tipping · finale group number.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>Ballroom Culture</h3>
+          <p>Harlem's ball scene built houses, categories, and voguing — a parallel competitive tradition that feeds drag performance today.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fact-card">
+          <h3>Drag Brunch</h3>
+          <p>The modern daytime cabaret: dining audience, seated at tables, show woven between courses — the 1655 tavern formula, reborn with mimosas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACT V: MODERN REVUE -->
+<section class="act" id="act-revue">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow"><span class="act-number">Act V</span><span>1979 — Today</span></p>
+    <h2>The Modern Revue: Male Revues, Showgirls &amp; the Night Out</h2>
+    <p class="lede">The revue — cabaret's big-ensemble cousin — is alive everywhere from Vegas residencies to bachelorette weekends.</p>
+    <p>
+      A <strong>revue</strong> is a multi-act theatrical show of music, dance, and sketches without a
+      single plot — the format the Folies Bergère perfected and Las Vegas industrialized. Its most
+      famous modern descendant on the men's side is the <strong>male revue</strong>:
+      <strong>Chippendales</strong>, founded in Los Angeles in 1979, built the first all-male
+      choreographed strip revue aimed at female audiences, complete with the now-iconic cuffs-and-collar
+      costume. Touring productions like Thunder From Down Under and Magic Mike Live followed, and
+      today male revues and private male entertainers are a fixture of bachelorette parties,
+      birthdays, and girls' nights out across the country.
+    </p>
+    <p>
+      On the women's side, the showgirl revue tradition — feathers, rhinestones, and precision
+      choreography — runs from the Folies and the Lido through the Tropicana and Jubilee! in Las
+      Vegas, while neo-burlesque troupes keep the intimate, wink-and-tease version of the art alive
+      in clubs and theatres worldwide. Whatever the form, the cabaret promise is unchanged since
+      1881: a small room, a drink on the table, and performers close enough to make the night feel
+      like a secret.
+    </p>
+  </div>
+</section>
+
+<!-- GLOSSARY -->
+<section class="act act-alt" id="glossary">
+  <div class="container" style="max-width:980px">
+    <p class="rule-ornament eyebrow justify-content-center"><span>Programme Notes</span></p>
+    <h2 class="text-center">A Glossary of the Night</h2>
+    <div class="row mt-4 glossary">
+      <div class="col-md-6">
+        <dl>
+          <dt>Master of Ceremonies (MC / Emcee)</dt>
+          <dd>The host who introduces acts, works the crowd, and sets the tone — cabaret's defining role since Rodolphe Salis.</dd>
+          <dt>Revue</dt>
+          <dd>A multi-act show of song, dance, and sketches with no single storyline; the format of the Folies Bergère, Vegas spectaculars, and modern male revues.</dd>
+          <dt>Burlesque</dt>
+          <dd>Originally theatrical parody; in America, a variety show famed for comedy and striptease. Revived in the 1990s as neo-burlesque.</dd>
+          <dt>Striptease</dt>
+          <dd>The art of the gradual, theatrical reveal — built on anticipation, costume, and character rather than mere undress.</dd>
+          <dt>Ecdysiast</dt>
+          <dd>A tongue-in-cheek "scholarly" term for a striptease artist, coined by critic H.L. Mencken in 1940.</dd>
+        </dl>
+      </div>
+      <div class="col-md-6">
+        <dl>
+          <dt>Kabarett</dt>
+          <dd>The German strain of cabaret, defined by political satire and dark wit, at its height in Weimar-era Berlin.</dd>
+          <dt>Can-Can</dt>
+          <dd>The high-kicking chorus dance of Parisian dance halls, made world-famous at the Moulin Rouge.</dd>
+          <dt>Drag</dt>
+          <dd>Performance art of exaggerated gender presentation — queens, kings, and everything between — staged in classic cabaret format.</dd>
+          <dt>Tableau Vivant</dt>
+          <dd>"Living picture" — posed, motionless performers, historically used to stage artistic (and legally permissible) nudity in revues.</dd>
+          <dt>Supper Club</dt>
+          <dd>An upscale restaurant-nightclub where dinner and a floor show share the evening — the polished American form of the cabaret room.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="act" id="faq">
+  <div class="container" style="max-width:880px">
+    <p class="rule-ornament eyebrow justify-content-center"><span>Before the Curtain</span></p>
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+            What exactly is a cabaret show?
+          </button>
+        </h3>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            A cabaret is live entertainment — music, song, dance, comedy, or recitation — performed in an
+            intimate venue where the audience sits at tables, usually eating or drinking. An MC introduces
+            the acts and ties the evening together. The closeness between performer and audience is the
+            whole point.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+            What's the difference between cabaret and burlesque?
+          </button>
+        </h3>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Cabaret is the format — the intimate room, the seated audience, the MC, the variety of acts.
+            Burlesque is one style of act that often appears within it: theatrical, comedic, and risqué
+            performance built on parody and the art of the tease. All burlesque shows are cabaret in
+            structure; not all cabaret is burlesque.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+            Are drag shows considered cabaret?
+          </button>
+        </h3>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes — drag shows are one of the most popular modern forms of cabaret. They follow the classic
+            structure exactly: a host (the MC), a sequence of varied acts, comedy and music, and direct
+            audience interaction in an intimate venue, from nightclub stages to drag brunches.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+            Where did the word "cabaret" come from?
+          </button>
+        </h3>
+        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            The word first appears in 1655 and comes from a Middle Dutch term for a tavern. It originally
+            meant a simple drinking establishment; by 1912 it had taken on its modern meaning of a
+            restaurant or nightclub with live entertainment.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+            What is a male revue?
+          </button>
+        </h3>
+        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            A male revue is a choreographed, multi-act stage show of male dancers and entertainers,
+            descended from cabaret's revue tradition. Chippendales pioneered the modern format in Los
+            Angeles in 1979, and today male revues and private male entertainers are a mainstay of
+            bachelorette parties and girls' nights out.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h3 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+            Is cabaret always adult entertainment?
+          </button>
+        </h3>
+        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Not always — piano-bar cabaret, jazz cabaret, and musical-theatre cabaret are sophisticated
+            but all-ages-appropriate. That said, the form's European roots carry a deliberately
+            underground, after-dark character, and many of its branches — burlesque, striptease, drag,
+            and revue — are oriented toward adult audiences.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="footer-mark mb-2">La Cabaret</p>
+    <div class="marquee-dots" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <p class="muted-note mb-1">An informational guide to cabaret, burlesque, drag &amp; revue entertainment.</p>
+    <p class="muted-note mb-0">&copy; 2026 La Cabaret. The lights dim, the curtain rises.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
